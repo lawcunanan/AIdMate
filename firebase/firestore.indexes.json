@@ -1,0 +1,32 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "health",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "he_UserREF",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "he_timestamp",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "emergencyno",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "em_UserREF",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "em_timestamp",
+          "order": "DESCENDING"
+        }
+      ]
+    }
+  ]
+}
