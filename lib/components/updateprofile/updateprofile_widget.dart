@@ -125,7 +125,7 @@ class _UpdateprofileWidgetState extends State<UpdateprofileWidget> {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            'Basic Information',
+                            'Basic Informations',
                             style: FlutterFlowTheme.of(context)
                                 .titleLarge
                                 .override(
